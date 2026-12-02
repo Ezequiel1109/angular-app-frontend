@@ -5,7 +5,6 @@ import { FormComponent } from './form.component';
 
 @Component({
   selector: 'app-product',
-  standalone: true,
   imports: [FormComponent],
   templateUrl: './product.component.html',
   styleUrl: './product.component.css',
