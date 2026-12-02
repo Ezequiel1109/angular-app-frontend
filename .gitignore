@@ -40,3 +40,8 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+.env
+.env.*
+!.env.example
+.codex-recovery-backup-*.zip
