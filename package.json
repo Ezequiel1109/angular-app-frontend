@@ -36,5 +36,11 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~5.8.3"
+  },
+  "overrides": {
+    "@angular-devkit/build-angular": {
+      "terser": "5.51.4"
+    },
+    "http-proxy-middleware@3.0.7": "3.0.11"
   }
 }
